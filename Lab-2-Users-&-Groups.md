@@ -29,7 +29,8 @@ Ria, Amit, and Priya all get the same permissions through the Developers group.
 <img width="1440" height="900" alt="Screenshot 2026-06-04 at 10 41 55 AM" src="https://github.com/user-attachments/assets/17c2d2d4-0ea7-4ccb-b808-61790253d678" />
 
 2.Open Identity & Security.
-![Uploading Screenshot 2026-06-04 at 11.07.27 AM.png…]()
+
+<img width="1440" height="900" alt="Screenshot 2026-06-04 at 11 07 27 AM" src="https://github.com/user-attachments/assets/dd6bfbdc-dfc0-41e2-acca-a89999736ffc" />
 
 3.Select Domains (or IAM, depending on your tenancy setup).
 
