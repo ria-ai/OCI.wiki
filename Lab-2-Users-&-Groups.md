@@ -34,6 +34,8 @@ Ria, Amit, and Priya all get the same permissions through the Developers group.
 
 3.Select Domains (or IAM, depending on your tenancy setup).
 
+<img width="1440" height="900" alt="Screenshot 2026-06-04 at 11 11 49 AM" src="https://github.com/user-attachments/assets/008a68b1-ffa3-415f-8d7b-b96b66d6ec0a" />
+
 4.Open:
 Users to manage users
 Groups to manage groups
