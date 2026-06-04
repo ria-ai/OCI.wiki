@@ -42,12 +42,12 @@ Resources in one compartment can have different permissions from another.
 <img width="1440" height="900" alt="Screenshot 2026-06-04 at 10 46 04 AM" src="https://github.com/user-attachments/assets/1342fe9c-45b1-422e-b247-e6a1daad0d56" />
 
 4.Enter:
-Name (e.g., Development)
+Name (e.g., hub_compartment)
 
 Description
 
 Parent Compartment (usually Root/Tenancy)
 
-<img width="1440" height="900" alt="Screenshot 2026-06-04 at 10 47 51 AM" src="https://github.com/user-attachments/assets/9da702be-8680-4431-9c31-41addee73ee1" />
+<img width="1440" height="900" alt="Screenshot 2026-06-04 at 11 27 46 AM" src="https://github.com/user-attachments/assets/dbe660bd-cc2c-411e-8509-5187b8ef8cef" />
 
 5.Click Create.
