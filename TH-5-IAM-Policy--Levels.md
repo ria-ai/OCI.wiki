@@ -1,28 +1,14 @@
 In Oracle Cloud IAM (Identity and Access Management), policies can be applied at different levels to control who can access what.
 # IAM Policy Levels
-## 1.Tenancy Level
-Highest level.
-Policy applies across the entire tenancy.
-Example:
-```
-Allow group Developers to manage instances in tenancy
-```
-## 2. Compartment Level
-Most commonly used.
-Policy applies only to a specific compartment (project/folder).
-Example:
-```
-Allow group Developers to manage instances in compartment Dev
-```
-## 3. Resource Level (via conditions)
-Restricts access to specific resources or attributes.
-Example:
-```
-Allow group Developers to use buckets in compartment Dev where target.bucket.name='app-data'
-```
-## Common IAM Components
-Users → Individual accounts.
-Groups → Collections of users.
-Policies → Rules that grant permissions.
-Compartments → Logical containers for resources.
-Dynamic Groups → Groups of cloud resources (instances, functions, etc.).
+There are 4 levles of policy.
+## 1.Inspect
+This is the 1st level of policy.If you access oci_maygroup then they can only see the services.
+
+## 2. Read
+This is the 2nd level of policy.If you give the policy of read to a group of people they can only see the details of services.
+
+## 3. Use
+This is the 3rd level of policy.If you this level of policy to a group of people they can edit and update and others in the services except create and delete .
+
+## 4.Manage
+This is the 4th or highest level of policy.If you give this level of policy to a group of people they can do everything whatever they want.They can manage the services as they want.
