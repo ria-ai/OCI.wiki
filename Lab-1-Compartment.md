@@ -51,3 +51,42 @@ Parent Compartment (usually Root/Tenancy)
 <img width="1440" height="900" alt="Screenshot 2026-06-04 at 11 27 46 AM" src="https://github.com/user-attachments/assets/dbe660bd-cc2c-411e-8509-5187b8ef8cef" />
 
 5.Click Create.
+
+# Child Compartments
+Child Compartments are compartments created inside another compartment instead of directly under the Root.
+
+If we will not create child compartment then the services which we create will automatically create under root compartment. And anyone can access it.
+
+# Structure
+You can create compartments inside other compartments up to six levels. This helps you organize resources based on your company structure (like department → project → environment).
+
+# Creation of Child Compartments
+# Step 1:
+• Log in to OCI.
+
+• Click the Menu/ Burger menu (top-left ☰).
+
+• Click Identity & Security.
+
+• Click Compartments
+
+# Step 2:
+Click the blue Create Compartment button.
+
+<img width="1440" height="900" alt="Screenshot 2026-06-05 at 1 32 52 PM" src="https://github.com/user-attachments/assets/e17f4214-02cf-49b1-9d69-d24e7707dae4" />
+
+# Step:3
+• Name: Enter a name (e.g., hub_network_compartment)
+
+• Description: Write what it is used for (e.g., For networking services)
+
+• Parent Compartment: This is the most important step. Choose where to create it:
+```
+  • If you select Root, it will be a main compartment 
+
+  • If you select any existing compartment, it will become a Child Compartment 
+```
+<img width="1440" height="900" alt="Screenshot 2026-06-05 at 1 37 54 PM" src="https://github.com/user-attachments/assets/0949a581-73c2-41ec-9413-44c79f9e77fb" />
+
+Step:4
+Click create compartment.
