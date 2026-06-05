@@ -1,6 +1,6 @@
 In Oracle Cloud IAM (Identity and Access Management), policies can be applied at different levels to control who can access what.
 # IAM Policy Levels
-There are 4 levles of policy.
+There are 4 levels of policy.
 ## 1.Inspect
 This is the 1st level of policy.If you access oci_maygroup then they can only see the services.
 
