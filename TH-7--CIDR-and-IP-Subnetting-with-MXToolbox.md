@@ -1,4 +1,5 @@
-1. What is CIDR?
+# 1. What is CIDR?
+
 CIDR (Classless Inter-Domain Routing) is a way of representing an IP address and its network prefix.
 CIDR replaced this with a flexible system using a Slash Notation (e.g., /24). This number indicates how many bits are dedicated to the Network portion of the address, leaving the rest for Hosts.
 
