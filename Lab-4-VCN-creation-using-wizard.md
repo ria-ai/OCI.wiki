@@ -1,0 +1,32 @@
+# 1.Click on the burger menu then click Identity and security then click Networking
+
+<img width="1440" height="900" alt="Screenshot 2026-06-11 at 9 37 17 AM" src="https://github.com/user-attachments/assets/fc937272-2267-444d-beca-326cd59aef7c" />
+
+# 2.Click the compartment
+
+<img width="1440" height="900" alt="Screenshot 2026-06-11 at 9 40 31 AM" src="https://github.com/user-attachments/assets/2d00843a-236c-405c-9361-a9adcf980ecc" />
+
+# 3.Click on Actions then click on Start VCN wizard
+
+<img width="1440" height="900" alt="Screenshot 2026-06-11 at 9 40 39 AM" src="https://github.com/user-attachments/assets/f467d78e-0bd2-4836-8638-ca2fd07059ba" />
+
+# 4. Click on the first option
+
+<img width="1440" height="900" alt="Screenshot 2026-06-11 at 9 40 59 AM" src="https://github.com/user-attachments/assets/7ead5dc7-ddcb-49ff-8e40-732f53a19108" />
+
+# 5.Click on Next
+
+<img width="1440" height="900" alt="Screenshot 2026-06-11 at 9 41 32 AM" src="https://github.com/user-attachments/assets/fffb5c0a-b8cf-47ab-9b67-ff9dee3370cd" />
+
+# 6.Fill up the Basic Informations
+
+<img width="1440" height="900" alt="Screenshot 2026-06-11 at 9 47 20 AM" src="https://github.com/user-attachments/assets/0e4f184e-4f1f-430e-a9cd-de5811b512f4" />
+
+# 7. Click on Create 
+
+<img width="1440" height="900" alt="Screenshot 2026-06-11 at 9 49 45 AM" src="https://github.com/user-attachments/assets/d4f49320-9439-4adf-9b82-021fe4d97933" />
+
+
+
+
+
