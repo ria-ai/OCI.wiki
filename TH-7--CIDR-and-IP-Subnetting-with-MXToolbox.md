@@ -50,7 +50,7 @@ MXToolbox provides an online subnet calculator.
 
 Website:
 
-[MXToolbox CIDR Calculator](https://mxtoolbox.com/subnetcalculator)
+[MXToolbox CIDR Calculator](https://mxtoolbox.com)
 
 Steps:
 
