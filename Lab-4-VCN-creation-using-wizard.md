@@ -25,7 +25,9 @@
 Oracle automatically suggests you VCN IPv4 CIDR block
 
 <img width="1440" height="900" alt="Screenshot 2026-06-16 at 10 14 32 AM" src="https://github.com/user-attachments/assets/88ca1815-f151-4d7c-8707-8a0b46f76d29" />
+
 # 7. Click on Next
+
 <img width="1440" height="900" alt="Screenshot 2026-06-16 at 10 15 16 AM" src="https://github.com/user-attachments/assets/55118579-9820-463d-8062-cfbced839350" />
 
 
