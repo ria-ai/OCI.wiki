@@ -25,18 +25,19 @@
 Oracle automatically suggests you VCN IPv4 CIDR block
 
 <img width="1440" height="900" alt="Screenshot 2026-06-16 at 10 14 32 AM" src="https://github.com/user-attachments/assets/88ca1815-f151-4d7c-8707-8a0b46f76d29" />
+# 7. Click on Next
 <img width="1440" height="900" alt="Screenshot 2026-06-16 at 10 15 16 AM" src="https://github.com/user-attachments/assets/55118579-9820-463d-8062-cfbced839350" />
 
 
-# 7. Click on Create 
+# 8. Click on Create 
 
 <img width="1440" height="900" alt="Screenshot 2026-06-11 at 9 49 45 AM" src="https://github.com/user-attachments/assets/d4f49320-9439-4adf-9b82-021fe4d97933" />
 
-# 8. When all processes are done click View VCN
+# 9. When all processes are done click View VCN
 
 <img width="1440" height="900" alt="Screenshot 2026-06-16 at 10 34 03 AM" src="https://github.com/user-attachments/assets/25fbefca-4195-42fc-b25f-196b7189b973" />
 
-# 9. After clicking we get
+# 10. After clicking we get
 
 <img width="1440" height="900" alt="Screenshot 2026-06-16 at 10 34 53 AM" src="https://github.com/user-attachments/assets/b2f5fc41-3cc0-4c8d-b849-142a06988075" />
 
