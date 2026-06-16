@@ -20,3 +20,4 @@ Policy Builder: You can use the "Show manual editor" toggle to type the statemen
 # 6.Add Tags (Optional): Recommended for tracking and automation
 
 # 7.Click Create
+<img width="1440" height="900" alt="Screenshot 2026-06-16 at 9 56 41 AM" src="https://github.com/user-attachments/assets/9ead60c4-1a83-41de-8d3a-598d47c8138e" />
