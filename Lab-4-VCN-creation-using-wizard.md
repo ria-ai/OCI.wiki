@@ -20,7 +20,7 @@
 
 # 6.Fill up the Basic Informations
 
-<img width="1440" height="900" alt="Screenshot 2026-06-11 at 9 47 20 AM" src="https://github.com/user-attachments/assets/0e4f184e-4f1f-430e-a9cd-de5811b512f4" />
+<img width="1440" height="900" alt="Screenshot 2026-06-16 at 10 32 51 AM" src="https://github.com/user-attachments/assets/a6224503-d38e-413d-9fdb-bd110c561e42" />
 
 Oracle automatically suggests you VCN IPv4 CIDR block
 
