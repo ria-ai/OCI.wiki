@@ -21,3 +21,21 @@ Policy Builder: You can use the "Show manual editor" toggle to type the statemen
 
 # 7.Click Create
 <img width="1440" height="900" alt="Screenshot 2026-06-16 at 9 56 41 AM" src="https://github.com/user-attachments/assets/9ead60c4-1a83-41de-8d3a-598d47c8138e" />
+
+# Providing the inspect policy to the test_group for the hub_compartment
+Fill the name and description and select hub_compartment from Compartment list
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 10 22 23 AM" src="https://github.com/user-attachments/assets/d1676498-2d47-4677-98b3-d13114e7c8b6" />
+
+# Providing the read policy to the test_group for the hub_compartment
+Fill the name and description and select hub_compartment from Compartment list
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 10 25 10 AM" src="https://github.com/user-attachments/assets/5e646cd9-bec6-47f2-a9f9-b1af1684d0a6" />
+
+# Providing the use policy to the test_group for the hub_compartment
+Fill the name and description and select hub_compartment from Compartment list
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 10 27 19 AM" src="https://github.com/user-attachments/assets/79ef808a-6e69-45c7-ba46-dea1e0838e4c" />
+
+# Providing the manage policy to the test_group for the hub_compartment
+Fill the name and description and select hub_compartment from Compartment list
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 10 29 25 AM" src="https://github.com/user-attachments/assets/35b29d00-85c6-4147-a754-a59365217c8a" />
+
+
