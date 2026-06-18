@@ -4,6 +4,7 @@ CIDR /24 means:
 
 24 bits = Network
 8 bits = Host
+
 Example:
 ```
 192.168.1.0/24
