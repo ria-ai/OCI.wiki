@@ -10,16 +10,6 @@ Import/Export: You can import files from Visio (.vsdx), Lucidchart, and Gliffy. 
 
 Offline App: There is a desktop version for Windows, macOS, and Linux if you prefer working without an internet connection.
 
-1. Key Features
-Massive Shape Library: It has dedicated libraries for cloud providers (AWS, Azure, Google Cloud, and OCI), networking, UML, flowcharts, and even floor plans.
-
-No Login Required: You can start diagramming immediately without creating an account.
-
-Privacy-First: You choose where to save your data (Google Drive, OneDrive, GitHub, GitLab, or locally on your device). It doesn't store your diagrams on its own servers.
-
-Import/Export: You can import files from Visio (.vsdx), Lucidchart, and Gliffy. You can export to PNG, JPEG, SVG, PDF, and even HTML.
-
-Offline App: There is a desktop version for Windows, macOS, and Linux if you prefer working without an internet connection.
 
 1. Key Features
 Massive Shape Library: It has dedicated libraries for cloud providers (AWS, Azure, Google Cloud, and OCI), networking, UML, flowcharts, and even floor plans.
@@ -31,18 +21,7 @@ Privacy-First: You choose where to save your data (Google Drive, OneDrive, GitHu
 Import/Export: You can import files from Visio (.vsdx), Lucidchart, and Gliffy. You can export to PNG, JPEG, SVG, PDF, and even HTML.
 
 Offline App: There is a desktop version for Windows, macOS, and Linux if you prefer working without an internet connection.
- # Key Features
-Massive Shape Library: It has dedicated libraries for cloud providers (AWS, Azure, Google Cloud, and OCI), networking, UML, flowcharts, and even floor plans.
-
-No Login Required: You can start diagramming immediately without creating an account.
-
-Privacy-First: You choose where to save your data (Google Drive, OneDrive, GitHub, GitLab, or locally on your device). It doesn't store your diagrams on its own servers.
-
-Import/Export: You can import files from Visio (.vsdx), Lucidchart, and Gliffy. You can export to PNG, JPEG, SVG, PDF, and even HTML.
-
-Offline App: There is a desktop version for Windows, macOS, and Linux if you prefer working without an internet connection.
-
-
+ 
 
 Practice Exercise 1: Basic Subnet Layout
 
