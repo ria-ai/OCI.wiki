@@ -56,6 +56,15 @@ A Private IP is an address used Inside a local network (LAN) and not accessible 
 
 • 172.16.0.10
 
+# Work Flow:
+
+1.Your device → Private IP (192.168.1.10)
+
+2.Router → Converts to Public IP (e.g., 49.x.x.x)
+
+3.Internet → Responds
+
+4.Router → Sends back to your device
 
 
 
