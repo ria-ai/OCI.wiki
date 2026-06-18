@@ -1,7 +1,7 @@
 # What is Instance?
 An Instance in Oracle Cloud Infrastructure (OCI) is essentially a virtual or physical computer hosted in the cloud. Think of it as a remote server that you can rent to run applications, host websites, or process data without having to buy and maintain the physical hardware yourself.
 
-# Step-By-Step Guide to Create Instance
+# # Step-By-Step Guide to Create Instance
 
 # # Step 1: Access the Console
 
@@ -52,6 +52,41 @@ This places the instance on a high-speed, low-latency network (RDMA). This is sp
 <img width="1440" height="900" alt="Screenshot 2026-06-18 at 11 31 20 AM" src="https://github.com/user-attachments/assets/bf4afa80-778d-41cd-b0b7-675064d09a44" />
 
 6. Click on Next
-<img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 00 07 PM" src="https://github.com/user-attachments/assets/6fe7d08c-acac-411a-95d3-1a12c6792171" />
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 11 32 49 AM" src="https://github.com/user-attachments/assets/611961f4-42c3-4432-bba2-b37599f5b07d" />
 7. Click on Next
 <img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 00 07 PM" src="https://github.com/user-attachments/assets/098a8ca9-f8b3-4168-b089-1aa5fc318b64" />
+
+# Step 3: Networking
+VCN: Select the Virtual Cloud Network you created earlier.
+
+Subnet: Select a subnet.
+
+o Choose a Public Subnet if you want to access the instance via the internet.
+
+o Choose a Private Subnet for internal-only databases or backend services.
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 04 51 PM" src="https://github.com/user-attachments/assets/1e5992b5-2d78-4776-9ca2-2db75a69fe55" />
+
+Public IP: Ensure Assign a public IPv4 address is selected if you need internet access.
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 06 51 PM" src="https://github.com/user-attachments/assets/5ff7e1b0-455d-43cc-87d6-200cbf7c7598" />
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 08 06 PM" src="https://github.com/user-attachments/assets/4da4f519-926a-4dd0-8d61-9b8244fe8935" />
+
+# Step 4: Authentication (The Key Step)
+1.Add SSH Keys: For Linux, you need a key pair to log in.
+o Select Generate a key pair for me. Download Private key and Public key.
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 08 44 PM" src="https://github.com/user-attachments/assets/12694838-da3f-4e20-a25b-02b77405355b" />
+
+# Step 5: Storage
+Boot Volume (C drive in laptop/computer.)
+1. Choose Boot volume and block volume
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 13 41 PM" src="https://github.com/user-attachments/assets/ab4de28e-aeb1-4f82-8a93-58d3f26eb29d" />
+
+# Step 6: Finalize
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 13 53 PM" src="https://github.com/user-attachments/assets/94990420-9932-42b2-811c-eef97c23b22d" />
+Click on create
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 14 24 PM" src="https://github.com/user-attachments/assets/8011913d-0e0f-436a-8039-680e6c927e8c" />
+<img width="1440" height="900" alt="Screenshot 2026-06-18 at 2 16 27 PM" src="https://github.com/user-attachments/assets/c7389983-dd0f-4cd8-a5a9-0c011eb795b3" />
+
+
+
+
+
