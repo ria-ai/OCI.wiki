@@ -66,6 +66,17 @@ A Private IP is an address used Inside a local network (LAN) and not accessible 
 
 4.Router → Sends back to your device
 
+Every IP network is defined by two mandatory limits (not assignable to any individual system):
+
+Network ID (first address) eg. 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16
+Broadcast ID (last address) eg. 10.255.255.255/8, 172.31.255.255/12, and 192.168.255.255/16
+CLASS of IP Addresses (IP Addresses are assigned between Network ID and Broadcast ID):
+
+CLASS A: 10.0.0.0/8 to 10.255.255.255/8 (used by large enterprises and corporate networks)
+CLASS B: 172.16.0.0/12 to 172.31.255.255/12 (used by medium-sized networks, often in data centers or virtual machines)
+CLASS C: 192.168.0.0/16 to 192.168.255.255/16 (default for almost all home routers and small networks)
+
+
 
 
 
