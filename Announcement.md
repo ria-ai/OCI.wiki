@@ -51,5 +51,19 @@ These announcements are visible in:
 
 1. Login to OCI Console
 2. Click on Announcements from the top navigation menu
-
-
+<img width="1440" height="900" alt="Screenshot 2026-06-26 at 10 33 03 AM" src="https://github.com/user-attachments/assets/619a9e89-b0c3-43df-bc45-6866bba29a29" />
+3.Click on Announcement 
+<img width="1440" height="900" alt="Screenshot 2026-06-26 at 10 33 15 AM" src="https://github.com/user-attachments/assets/25bf8749-0427-412f-b040-2f42363055a7" />
+4. After clicking we get
+<img width="1440" height="900" alt="Screenshot 2026-06-26 at 10 34 00 AM" src="https://github.com/user-attachments/assets/0e2b2189-09ec-4808-b757-344da831764b" />
+5.Click on the root compartment
+<img width="1440" height="900" alt="Screenshot 2026-06-26 at 10 34 13 AM" src="https://github.com/user-attachments/assets/97d41b9f-777f-4df5-ae1a-b895c79b84e1" />
+6. After clicking we get
+<img width="1440" height="900" alt="Screenshot 2026-06-26 at 10 35 38 AM" src="https://github.com/user-attachments/assets/9746c7d3-539c-4d1c-9aa8-dbcd47f5636b" />
+7.Now click on Overview 
+<img width="1440" height="900" alt="Screenshot 2026-06-26 at 10 35 46 AM" src="https://github.com/user-attachments/assets/b6c09af4-c68f-45b9-8a92-86a9780c904f" />
+8.Now click on view heaith dashboard 
+9.After clicking we get
+<img width="1440" height="900" alt="Screenshot 2026-06-26 at 10 35 58 AM" src="https://github.com/user-attachments/assets/dc1afbcd-4825-448c-8f4c-317e4f7ef8fa" />
+10.Now clicking on History 
+<img width="1440" height="900" alt="Screenshot 2026-06-26 at 10 36 36 AM" src="https://github.com/user-attachments/assets/6122f370-ea18-4d62-a5c8-a7d9b0f8e9db" />
