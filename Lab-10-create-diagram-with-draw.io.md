@@ -2,7 +2,8 @@
 
  # Tenancy
 <img width="1440" height="900" alt="Screenshot 2026-06-30 at 2 36 46 PM" src="https://github.com/user-attachments/assets/3262bc21-93e7-474f-9e57-cb46d3b9668d" />
- # On-Prem vs Cloud
+ 
+# On-Prem vs Cloud
 
 <img width="1440" height="900" alt="Screenshot 2026-06-30 at 2 01 54 PM" src="https://github.com/user-attachments/assets/c549d8b2-c2c8-42d0-b654-1de58313c369" />
  # Region,AD and FD
