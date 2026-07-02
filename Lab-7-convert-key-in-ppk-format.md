@@ -1,9 +1,16 @@
 # convert key in ppk format
-At first go to terminal
-<img width="1440" height="900" alt="Screenshot 2026-06-28 at 12 10 03 PM" src="https://github.com/user-attachments/assets/19ace98c-f461-4788-a638-f194805588f2" />
-Then give the path
-<img width="1440" height="900" alt="Screenshot 2026-06-28 at 12 12 42 PM" src="https://github.com/user-attachments/assets/1fc51cc3-1631-474d-91b4-2be6cd8fbe1d" />
-Type Return
-<img width="1440" height="900" alt="Screenshot 2026-06-28 at 12 13 01 PM" src="https://github.com/user-attachments/assets/efcc57c6-f871-46b9-ac82-9c55f1da5a50" />
-Now the bastian_server is ready to use
 
+When we download a private SSH key it gets downloaded in the .key (PEM) format but for authentication to login to our instance using PuTTY we need private key in the .ppk (PuTTY Private Key) format. To change private key format to use with PuTTY we need PuTTYgen which is PuTTY Key Generator application.
+
+# Log in in Server using Putty
+
+1.Change Private key using “putty key gen" from type=key to .ppk format. 
+2.Load they key 
+3.then select save private key.
+4.Select file type as All Files (*.*) and select path to the private key
+5.Select the private key which is shown in .key extension and click open
+6.A Notice pop-up will appear click OK
+7.In action pannel click on Save private key
+8.A Warning pop-up will appear click Yes
+9.To save enter file name without extension and click Save
+10.Now bastian_server is ready to log in
