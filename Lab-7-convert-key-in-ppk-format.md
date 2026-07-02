@@ -8,7 +8,7 @@ When we download a private SSH key it gets downloaded in the .key (PEM) format b
 
 2.Load they key 
 
-3.then select save private key.
+3.then select save private key.In session give ip address or server and then in connection -> ssh -> auth -> Credentials -> browse private key for authentication then click Open.
 
 4.Select file type as All Files (*.*) and select path to the private key
 
