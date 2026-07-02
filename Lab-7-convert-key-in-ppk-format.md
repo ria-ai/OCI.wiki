@@ -5,12 +5,21 @@ When we download a private SSH key it gets downloaded in the .key (PEM) format b
 # Log in in Server using Putty
 
 1.Change Private key using “putty key gen" from type=key to .ppk format. 
+
 2.Load they key 
+
 3.then select save private key.
+
 4.Select file type as All Files (*.*) and select path to the private key
+
 5.Select the private key which is shown in .key extension and click open
+
 6.A Notice pop-up will appear click OK
+
 7.In action pannel click on Save private key
+
 8.A Warning pop-up will appear click Yes
+
 9.To save enter file name without extension and click Save
+
 10.Now bastian_server is ready to log in
