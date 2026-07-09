@@ -230,6 +230,12 @@ Now we can see the logical volume is mounted.
 ```
   vi /etc/fstab
 ```
+  
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 3 53 36 PM" src="https://github.com/user-attachments/assets/9d80bc90-10e0-4eea-8452-a9a48eb0b25d" />
+add in last line of fstab file “/dev/mapper/vg_u01-lv_u01 /u01 ext4 defaults,_netdev,nofail 0 2”
+```
+/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2
+```
 
 
 
