@@ -248,6 +248,7 @@ To check mount is properly done or not
 <img width="1440" height="900" alt="Screenshot 2026-07-09 at 6 56 58 PM" src="https://github.com/user-attachments/assets/f1404720-2fd9-41ba-aac2-8bf7a6e589ea" />
 
 Then check disk
+
 ```
       df -h
 ```
