@@ -253,7 +253,7 @@ Then check disk
       df -h
 ```
 
-<img width="1440" height="900" alt="Screenshot 2026-07-09 at 7 18 59 PM" src="https://github.com/user-attachments/assets/3aa1e6c8-f6df-4cca-8501-a0543e5bb44c" />
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 8 46 03 PM" src="https://github.com/user-attachments/assets/004c2fd0-16ce-4983-9389-2e127141def5" />
 In last, reboot the server and again run df -h and check
 ```
 df -h
