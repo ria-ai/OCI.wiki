@@ -126,6 +126,118 @@ Copy the Attach Commands
 ```
 lsblk
 ```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 1 38 23 PM" src="https://github.com/user-attachments/assets/9efd810a-e604-4482-8e7c-c45573b0a638" />
+
+3.Paste and run the commands. These commands log the instance into the OCI storage network.
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 1 56 44 PM" src="https://github.com/user-attachments/assets/3859f789-a6fb-4cc6-a352-ea9fb081d82e" />
+
+4.Run lsblk on Linux to verify the new disk (e.g., sdb or sdc) is visible.
+```
+lsblk
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 1 58 25 PM" src="https://github.com/user-attachments/assets/ff425bb2-7a9a-4fac-a199-044e8016f041" />
+
+5.We can run df –h command to check if this volume is showing or not. (It is still not showing so now we have to mount this volume to be ready to be used.)
+```
+df -h
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 03 12 PM" src="https://github.com/user-attachments/assets/69b4d897-63b6-43d1-a21d-ac1c253645fc" />
+
+Mounting Block Volumes to Instance.
+
+create new partition
+
+1.format disk
+Run fdisk /dev/sdb command and type m for help
+```
+    fdisk /dev/sdb
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 16 00 PM" src="https://github.com/user-attachments/assets/e3a80a40-3b2d-432c-b2fd-9bce1e964fd9" />
+
+Type “n” to create a new partition
+
+Press n to create new partition
+
+Press p or enter key to create primary partition
+
+Then add partition number
+
+Then enter twice for 1st sector and last sector
+
+select default and type "w"
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 21 12 PM" src="https://github.com/user-attachments/assets/8682fe62-62cf-479e-ac21-026cd8ef6b19" />
+
+2.Create a Physical Volume
+```
+    pvcreate /dev/sdb1
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 23 41 PM" src="https://github.com/user-attachments/assets/d500c4a4-636e-490c-beb1-ba1930ef0c6c" />
+To display the physical volume created
+```
+     pvdisplay /dev/sdb1
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 25 29 PM" src="https://github.com/user-attachments/assets/fcd9ee14-e306-4630-86b1-be78a5ecba74" />
+
+3.Create a Volume Group
+```
+vgcreate vg_u01 /dev/sdb1
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 27 38 PM" src="https://github.com/user-attachments/assets/041e359f-f74c-40c5-81ad-6ad08987e9d0" />
+
+Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent (PE).
+```
+   vgdisplay vg_u01
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 29 24 PM" src="https://github.com/user-attachments/assets/c8497de4-a678-4c03-8ad3-28e776bf77b7" />
+
+   
+4.Create a logical volume and map it to our volume group
+```
+ lvcreate -l 12799 -n lv_u01 vg_u01
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 36 00 PM" src="https://github.com/user-attachments/assets/df20ed6a-200b-4da9-951a-d97111c69fc5" />
+The number 12799 represents the extent size in the volume group vg_u01. Each extent is typically 4MB, so this would create a logical volume of
+
+approximately 51.2GB (12799 extents * 4MB per extent).
+
+To check the size of created lv run lsblk
+```
+        lsblk
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 38 14 PM" src="https://github.com/user-attachments/assets/17a97683-d829-418a-b0cd-57f09afe3cdd" />
+```
+   ls -l /dev/mapper/vg_u01-lv_u01
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 40 20 PM" src="https://github.com/user-attachments/assets/886b88cc-4325-4826-b41c-dd717d2302b0" />
+Logical volume is created inside our volume group.
+5.Format this logical volume using a file system
+```
+ mkfs.ext4 /dev/mapper/vg_u01-lv_u01
+```
+Create a Directory and mount the logical volume
+```
+      mkdir /u01
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 46 25 PM" src="https://github.com/user-attachments/assets/1cd305d9-ccbd-4b19-8958-5b11ff4713fb" />
+Mount file system (etx4/xfs)
+```
+     mount –t ext4 /dev/mapper/vg_u01-lv_u01 /u01
+```
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 2 49 23 PM" src="https://github.com/user-attachments/assets/ecd9f688-466f-406e-860c-6aadb801ad35" />
+Now we can see the logical volume is mounted.
+
+6.Mount this volume permanently in /etc/fstab or else after server reboot this volume will be removed.
+```
+  vi /etc/fstab
+```
+
+
+
+
+
+
+
+
 
 
 
