@@ -66,3 +66,56 @@ If you have already created a volume and want a one-time backup:
 5.Click Create Block Volume
 <img width="1440" height="900" alt="Screenshot 2026-07-09 at 10 36 19 AM" src="https://github.com/user-attachments/assets/c5591934-dc00-421d-8335-b97eea728a49" />
 
+# 2. Attach Block Volume to Instance
+Option 1 : Attach Volume
+
+1.Open created Block Volume
+
+2.Click “Attach to Instance”
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 10 47 46 AM" src="https://github.com/user-attachments/assets/6b81d935-b8a0-4227-93a9-6a54d246dc7d" />
+3.Select:
+o Attachment type → iSCSI (default)
+
+o Access Type
+
+o Instance
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 10 52 03 AM" src="https://github.com/user-attachments/assets/49578377-563a-4853-ad57-245fd3fb83da" />
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 10 52 03 AM" src="https://github.com/user-attachments/assets/7300c456-dc36-4df4-9016-2d816cdf31e0" />
+
+4.Click Attach
+Option 2:
+
+Once the volume is "Available," you must attach it to your compute instance:
+
+1.Go to Compute > Instances and select your instance.
+
+2.Under Storage, click Attached Block Volumes.
+
+3.Click Attach Block Volume.
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 11 02 06 AM" src="https://github.com/user-attachments/assets/da84dee4-b0f7-49e7-ad35-03ad95147924" />
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 11 02 48 AM" src="https://github.com/user-attachments/assets/84608fff-46b5-4013-9297-7bc5b1609e62" />
+
+4.Select the volume you just created
+
+5.choose the attachment type (typically iSCSI or Paravirtualized).
+
+6.Choose access
+
+7.Click attach
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 11 06 38 AM" src="https://github.com/user-attachments/assets/d16f301d-0c11-4f94-9479-265396760fa7" />
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 11 07 16 AM" src="https://github.com/user-attachments/assets/a69cc7d8-c14b-4ecc-b409-6a10ae0c2507" />
+
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 11 07 16 AM" src="https://github.com/user-attachments/assets/c05172de-fb75-430d-87d4-e7c8420eb400" />
+
+# 3. Connect inside Instance (Linux)
+
+Once the volume is "Available," you must attach it to your compute instance:
+
+On the Attached Block Volumes list, click the three dots (menu) next to your volume and select iSCSI Commands & Information.
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 12 07 02 PM" src="https://github.com/user-attachments/assets/4088adda-01c4-4fb2-9fe7-3b7c19b4dc3e" />
+
+Copy the Attach Commands
+
+<img width="1440" height="900" alt="Screenshot 2026-07-09 at 12 09 42 PM" src="https://github.com/user-attachments/assets/6b3bb4e7-4355-4594-896b-f50c709f2eff" />
+
+
