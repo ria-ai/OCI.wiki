@@ -118,4 +118,15 @@ Copy the Attach Commands
 
 <img width="1440" height="900" alt="Screenshot 2026-07-09 at 12 09 42 PM" src="https://github.com/user-attachments/assets/6b3bb4e7-4355-4594-896b-f50c709f2eff" />
 
+# 4. Attach Block Volume via Putty
+
+1.Log in to your instance via SSH in Putty.
+
+2.Run lsblk command to check the existing volumes in the server
+```
+lsblk
+```
+
+
+
 
