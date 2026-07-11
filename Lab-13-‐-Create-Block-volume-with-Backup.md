@@ -258,7 +258,8 @@ In last, reboot the server and again run df -h and check
 ```
 df -h
 ```
-<img width="1440" height="900" alt="Screenshot 2026-07-09 at 9 54 24 PM" src="https://github.com/user-attachments/assets/4de5c53a-5c41-4c6c-b353-eb922b629bf9" />
+<img width="1440" height="900" alt="Screenshot 2026-07-11 at 11 59 47 AM" src="https://github.com/user-attachments/assets/805689cc-1a93-4e01-894e-9f1bc041971e" />
+
 
 
 
