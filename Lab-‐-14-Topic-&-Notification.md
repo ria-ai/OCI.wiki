@@ -29,43 +29,44 @@ Automatically scale resources or trigger backups by linking a notification to an
 
 # Step 2: Choose the Correct Compartment
 
-1..On the left side of the screen, ensure you have selected the correct Compartment where you want the Topic to reside.
-<img width="1440" height="900" alt="Screenshot 2026-07-16 at 10 04 43 AM" src="https://github.com/user-attachments/assets/0c1609d1-933a-4b48-a7fb-fb497798d895" />
+1..On the left side of the screen, ensure you have selected the correct Compartment(always choose on the root) where you want the Topic to reside.
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 04 40 AM" src="https://github.com/user-attachments/assets/111c5c48-ac97-48ac-91fe-c69b5b2a70f4" />
 ```
- Note: It is a best practice to organize resources into specific child compartments rather than the root compartment.
+ Note: It is a best practice to organize resources into  the root compartment.
 ```
 # Step 3: Create the Topic
 
 1.Click the Create Topic button.
-<img width="1440" height="900" alt="Screenshot 2026-07-16 at 10 08 38 AM" src="https://github.com/user-attachments/assets/51c3c4e9-d858-405f-a71d-1660d193025b" />
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 11 52 AM" src="https://github.com/user-attachments/assets/8a55aab1-1364-436b-a24f-7e6d78e6a832" />
 2.In the dialog box, enter the following:
 o Name: Give it a clear, descriptive name (e.g., Network_Alarms_Topic).
 
 o Description (Optional): Briefly explain what this topic is for.
 
 3.Click Create. Your topic will now appear in the list with an "Active" status.
-<img width="1440" height="900" alt="Screenshot 2026-07-16 at 10 17 14 AM" src="https://github.com/user-attachments/assets/7c9f542e-ac96-466c-85dc-2a920afc814d" />
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 10 29 AM" src="https://github.com/user-attachments/assets/fc1862b0-be8a-478a-bd41-57a99a4d0d59" />
 
 # Step 4: Add a Subscription (The Endpoint)
 1.Click on the Name of the topic you just created.
-<img width="1440" height="900" alt="Screenshot 2026-07-16 at 10 19 26 AM" src="https://github.com/user-attachments/assets/aa7f3ac6-8521-48e5-bcd9-39318bd829b1" />
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 25 01 AM" src="https://github.com/user-attachments/assets/1b8e0e74-164a-4c8d-9e28-1762b17a9f16" />
 2.Click Create Subscription.
-<img width="1440" height="900" alt="Screenshot 2026-07-16 at 10 23 07 AM" src="https://github.com/user-attachments/assets/87a8c70b-c193-45f9-9187-c4b8ae291e59" />
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 26 44 AM" src="https://github.com/user-attachments/assets/9b61c44b-0086-43d8-a68e-f7bd7da09013" />
 3.Select a Protocol (e.g., Email).
 
 4.Enter the Value (e.g., your email address).
 
 5.Click Create.
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 28 08 AM" src="https://github.com/user-attachments/assets/e3c5555b-3a0c-4778-8314-f9b4fecf08cc" />
 
 # Step 5: Confirm the Subscription (Crucial)
 1.If you chose Email or SMS, the status will initially be Pending.
-<img width="1440" height="900" alt="Screenshot 2026-07-16 at 10 25 44 AM" src="https://github.com/user-attachments/assets/cccdccaa-770a-4bed-9ecc-e6b5e142b277" />
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 30 49 AM" src="https://github.com/user-attachments/assets/a8501914-6579-4142-b576-3933d9402f8d" />
 2.Check your inbox for a "Notification Subscription Confirmation" email from Oracle.
 
 3.Click the Confirm Subscription link in that email.
 
 4.Refresh your OCI Console; the status should now change to Deleted (if rejected) or Active.
-<img width="1440" height="900" alt="Screenshot 2026-07-16 at 10 30 18 AM" src="https://github.com/user-attachments/assets/9cdc211c-cda2-499c-b5ef-3d5ad896efe5" />
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 32 04 AM" src="https://github.com/user-attachments/assets/bb14b161-2d14-4af0-aad3-db191286d6c8" />
 
 
 
