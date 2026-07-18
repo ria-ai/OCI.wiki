@@ -39,12 +39,13 @@ Automatically scale resources or trigger backups by linking a notification to an
 1.Click the Create Topic button.
 <img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 11 52 AM" src="https://github.com/user-attachments/assets/8a55aab1-1364-436b-a24f-7e6d78e6a832" />
 2.In the dialog box, enter the following:
+
 o Name: Give it a clear, descriptive name (e.g., Network_Alarms_Topic).
 
 o Description (Optional): Briefly explain what this topic is for.
 
 3.Click Create. Your topic will now appear in the list with an "Active" status.
-<img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 10 29 AM" src="https://github.com/user-attachments/assets/fc1862b0-be8a-478a-bd41-57a99a4d0d59" />
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 3 40 27 PM" src="https://github.com/user-attachments/assets/75c94bb4-a3b8-415d-87ba-f0da97cfbea7" />
 
 # Step 4: Add a Subscription (The Endpoint)
 1.Click on the Name of the topic you just created.
