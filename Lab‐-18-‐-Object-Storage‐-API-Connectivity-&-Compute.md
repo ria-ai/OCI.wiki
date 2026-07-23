@@ -93,8 +93,39 @@ Use the cat command to view the API public key and copy it into Notepad for late
 <img width="1440" height="900" alt="Screenshot 2026-07-23 at 3 52 24 PM" src="https://github.com/user-attachments/assets/f7149bb0-6dc8-4f69-93eb-50a22349d9dc" />
 # Step 3 : Setting Up API Key for OCI User
 Navigate to Identity & Security --> domains --> choose default
-<img width="1440" height="900" alt="Screenshot 2026-07-23 at 3 56 11 PM" src="https://github.com/user-attachments/assets/b72c0b62-0039-4d8c-bdee-56ec9b8a21f3" />
-<img width="1440" height="900" alt="Screenshot 2026-07-23 at 3 58 44 PM" src="https://github.com/user-attachments/assets/fd0d6ed9-a18d-4a1a-a54b-0ae944d1f38c" />
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 3 56 11 PM" src="https://github.com/user-attachments/assets/a5a7b088-7bf1-4c8d-88b3-e752085d195a" />
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 3 58 44 PM" src="https://github.com/user-attachments/assets/0b1e7a13-b23a-458e-9072-48447264041b" />
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 3 59 24 PM" src="https://github.com/user-attachments/assets/ec9ba9b2-7d27-4874-a6b4-c562ff9c240e" />
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 4 00 11 PM" src="https://github.com/user-attachments/assets/5f4a1fe0-7ec9-4491-b991-a31b1c39bbbd" />
+Paste the public key that we previously saved in Notepad, and click on Add
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 4 14 36 PM" src="https://github.com/user-attachments/assets/3fd87f73-2677-40c5-b756-c5c421328b8d" />
+The following screen will appear after adding the API key
+
+You can now verify that all the details in the tab match the ones we entered while creating the configuration file
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 4 15 59 PM" src="https://github.com/user-attachments/assets/4ffa08c4-ef71-4cf9-86f4-576d24d81f0f" />
+The bucket is now successfully linked to the instance, allowing us to transfer the backup from the instance to the bucket.
+
+Run below command to transfer file to bucket
+```
+     oci os object put -bn <bucket name> --file <file name>
+     oci os object put -bn Test_bucket --file scripts23072026.tar
+```
+  
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 4 51 12 PM" src="https://github.com/user-attachments/assets/e6b5c77c-cabf-4896-9a20-98673d30e479" />
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 5 20 42 PM" src="https://github.com/user-attachments/assets/d0738930-fc62-49c0-835b-ca61621ce97b" />
+As the user was an administrator, I had already created a policy to manage all resources in the tenancy.
+However, if you encounter an error while uploading a file, it might be due to a lack of permissions. To address this, we created a policy that allows the user/group to manage objects in Compartment.
+```
+             allow service objectstorage <region> to manage object-family in compartment computecomp where target.bucket.name = <bucket name>
+```
+Now try to send file again to bucket,
+
+As we can see, file is transferred in bucket successfully.
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 5 24 36 PM" src="https://github.com/user-attachments/assets/bc6945e9-b2fc-4552-a517-5358f64771cf" />
+
+
+
+
 
 
 
