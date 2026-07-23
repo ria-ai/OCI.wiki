@@ -2,16 +2,24 @@
 # Step by step guide:
 1.Click on the burger menu then click compute then click instances.
 <img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 43 53 AM" src="https://github.com/user-attachments/assets/fb8d6759-9b42-46db-b088-439c382eabcf" />
-2.Click on the server and click on monitoring.
+2.Click on the server
 <img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 50 06 AM" src="https://github.com/user-attachments/assets/40dfec7b-d0e2-4a66-a071-14cccff72a8a" />
-3.Click on the three dots.
+a.Click on the details the click on more options then click on edit.
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 9 48 05 AM" src="https://github.com/user-attachments/assets/54cfce1a-6200-4814-b0cf-04251d318b9f" />
+b.Increase the number of OCPU and memory
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 9 49 48 AM" src="https://github.com/user-attachments/assets/03203b05-27f0-47b9-a57e-4e39a23c5fcb" />
+c.Click on Save changes
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 9 51 14 AM" src="https://github.com/user-attachments/assets/72f0e5f7-9a89-47d4-8f16-e277dbbd327c" />
+d.Click on reboot instance
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 9 52 35 AM" src="https://github.com/user-attachments/assets/97d4022c-e9b4-4718-a6cc-3c8cbda9a47d" />
+3.Click on monitoring then click on the three dots.
 <img width="1440" height="900" alt="Screenshot 2026-07-18 at 10 57 38 AM" src="https://github.com/user-attachments/assets/162a1032-0456-428b-9528-10a49e065035" />
 4.Then fill the basic details and creation mode must be basic mode.
 <img width="1440" height="900" alt="Screenshot 2026-07-18 at 2 14 39 PM" src="https://github.com/user-attachments/assets/5b3ef4f6-18f8-44df-84db-9a4c648dfbdf" />
 5.Fill up the metric description.
 <img width="1440" height="900" alt="Screenshot 2026-07-18 at 2 17 17 PM" src="https://github.com/user-attachments/assets/179b7e9c-07a1-48b3-a8ef-daeb166d2552" />
 6.Fill up Trigger rule 1
-<img width="1440" height="900" alt="Screenshot 2026-07-18 at 2 19 26 PM" src="https://github.com/user-attachments/assets/74fecf9a-bd8f-4d6e-a9c2-875945c36ec5" />
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 10 04 01 AM" src="https://github.com/user-attachments/assets/4502eb40-4fc5-4a18-b504-96923eca13d4" />
 7.Click on Next.
 <img width="1440" height="900" alt="Screenshot 2026-07-18 at 2 20 54 PM" src="https://github.com/user-attachments/assets/e9abb9a6-2178-41d1-9e12-1d915beb2ab2" />
 8.Fill up Define alarm notification.We must select the root compartment because we created our topic in the root compartment.
@@ -33,7 +41,7 @@ Steps for Memory Utilization:
 3.Fill up the Metric description
 <img width="1440" height="900" alt="Screenshot 2026-07-18 at 2 54 18 PM" src="https://github.com/user-attachments/assets/a3d6cfac-8169-4823-a96f-03b90fe8711a" />
 4.Fill up Trigger rule 1
-<img width="1440" height="900" alt="Screenshot 2026-07-18 at 3 09 03 PM" src="https://github.com/user-attachments/assets/04405879-1b6b-4441-8d96-e3b47d6c96cc" />
+<img width="1440" height="900" alt="Screenshot 2026-07-23 at 10 05 55 AM" src="https://github.com/user-attachments/assets/89ebaea3-2ec0-4cdd-bbba-84bb21551625" />
 5. Click on Next
 <img width="1440" height="900" alt="Screenshot 2026-07-18 at 3 09 54 PM" src="https://github.com/user-attachments/assets/2c969786-bb07-4069-b32c-461543cca5e8" />
 6.Fill up Define alarm notifications and select the same compartment where we created the topic in here it is root compartment.
