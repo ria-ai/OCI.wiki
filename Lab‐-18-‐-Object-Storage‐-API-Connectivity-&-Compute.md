@@ -85,11 +85,13 @@ Ensure that all the details are accurate and match what you initially entered wh
 
 <img width="1440" height="900" alt="Screenshot 2026-07-23 at 3 49 05 PM" src="https://github.com/user-attachments/assets/b03faaa9-2d07-48b5-9254-8b9573266974" />
 Use the cat command to view the API public key and copy it into Notepad for later use.
+
 ```
       cat <filename>
 
      cat oci_api_key_public.pem
 ```
+
 <img width="1440" height="900" alt="Screenshot 2026-07-23 at 3 52 24 PM" src="https://github.com/user-attachments/assets/f7149bb0-6dc8-4f69-93eb-50a22349d9dc" />
 # Step 3 : Setting Up API Key for OCI User
 Navigate to Identity & Security --> domains --> choose default
@@ -121,6 +123,7 @@ However, if you encounter an error while uploading a file, it might be due to a 
 Now try to send file again to bucket,
 
 As we can see, file is transferred in bucket successfully.
+
 <img width="1440" height="900" alt="Screenshot 2026-07-23 at 5 24 36 PM" src="https://github.com/user-attachments/assets/bc6945e9-b2fc-4552-a517-5358f64771cf" />
 
 
