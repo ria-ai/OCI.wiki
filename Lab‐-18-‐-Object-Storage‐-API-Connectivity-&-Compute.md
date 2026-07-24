@@ -30,9 +30,8 @@ A) Install Python 3:
 ```
 <img width="1440" height="900" alt="Screenshot 2026-07-23 at 2 15 58 PM" src="https://github.com/user-attachments/assets/7ecdce9b-ce97-4eba-93c5-7265f896726c" />
 B) Install Pip:
-```
-sudo dnf install python3-pip
-```
+```sudo dnf install python3-pip```
+
 <img width="1440" height="900" alt="Screenshot 2026-07-23 at 2 18 35 PM" src="https://github.com/user-attachments/assets/7123c092-dac7-4bf3-ba42-c7da7ef1cea7" />
 C) Install OCI CLI:
 ```
