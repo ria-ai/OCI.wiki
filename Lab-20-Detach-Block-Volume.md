@@ -25,12 +25,15 @@ umount /u01
 ```
 <img width="1440" height="900" alt="Screenshot 2026-07-30 at 10 13 08 AM" src="https://github.com/user-attachments/assets/8ea4daba-1cf9-49ca-8627-e1e5dabd253b" />
 Again run below commands to check volume unmounted or not?
+
 ```
 lsblk
 ```
+
 ```
 df -h
 ```
+
 <img width="1440" height="900" alt="Screenshot 2026-07-30 at 10 29 14 AM" src="https://github.com/user-attachments/assets/45a27139-f1b0-49c0-a738-736438f7409d" />
 <img width="1440" height="900" alt="Screenshot 2026-07-30 at 10 32 12 AM" src="https://github.com/user-attachments/assets/463ab5d2-88be-4f93-8071-6f30c833c98d" />
 Since the mounted folder is not visible, but the volume is still present, we will execute the iSCSI detach command in PuTTY.
