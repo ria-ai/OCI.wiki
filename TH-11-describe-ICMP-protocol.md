@@ -32,8 +32,11 @@ ICMP does not use TCP or UDP ports.
 For example:
 
 TCP → Port 22 (SSH)
+
 TCP → Port 443 (HTTPS)
+
 UDP → Port 53 (DNS)
+
 ICMP → No port number
 
 Instead, ICMP uses message types and codes.
