@@ -6,8 +6,11 @@ Think of it as a virtual firewall for a subnet.
 # Components of Security List
 
 Source
+
 Destination
+
 Port
+
 Protocol
 
 Main types of rules
