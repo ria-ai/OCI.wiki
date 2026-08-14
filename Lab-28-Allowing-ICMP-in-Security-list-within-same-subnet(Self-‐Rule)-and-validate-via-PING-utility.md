@@ -16,7 +16,7 @@ ping (host IP)
 ```
 As we can see in below screen ,we are not able to connect/ping to one instance to another.
 
-<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 44 12 AM" src="https://github.com/user-attachments/assets/5bcff12f-091b-41e7-98de-b068487975f1" />
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 10 46 53 PM" src="https://github.com/user-attachments/assets/5062d668-0b13-4c89-b972-b0033e1e604f" />
 
 Go to console, click on burger menu and select VCN in Networking section
 
