@@ -41,7 +41,8 @@ Again open security list and click on add Ingress rule under Ingress rule
 
 New rule is created.as this rule allowed to connect 2 instance in the same subnet.
 
-<img width="1440" height="900" alt="Screenshot 2026-08-14 at 10 02 41 AM" src="https://github.com/user-attachments/assets/c50e86f7-2cec-4a94-b988-9cb44c75dccf" />
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 10 59 27 PM" src="https://github.com/user-attachments/assets/b78cc2b4-7133-43c4-addb-a517102f9bc0" />
+
 
 As we can see here, we are now able to connect/ping between 2 instances in same subnet
 
