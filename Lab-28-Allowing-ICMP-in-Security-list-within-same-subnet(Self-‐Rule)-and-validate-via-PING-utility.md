@@ -37,7 +37,7 @@ Open your Public/private subnet and copy IPv4 CIDR
 
 Again open security list and click on add Ingress rule under Ingress rule
 
-<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 56 44 AM" src="https://github.com/user-attachments/assets/643dff09-4147-4587-8572-6bc15090f7a1" />
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 10 49 43 PM" src="https://github.com/user-attachments/assets/9a418218-358d-4376-832a-7c197550ab21" />
 
 New rule is created.as this rule allowed to connect 2 instance in the same subnet.
 
@@ -45,6 +45,7 @@ New rule is created.as this rule allowed to connect 2 instance in the same subne
 
 As we can see here, we are now able to connect/ping between 2 instances in same subnet
 
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 10 56 48 PM" src="https://github.com/user-attachments/assets/d1be767d-7c22-4de8-b66b-f46903509e84" />
 
 
 
