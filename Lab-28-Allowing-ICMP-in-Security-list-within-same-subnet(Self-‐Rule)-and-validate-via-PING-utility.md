@@ -2,3 +2,50 @@ Open 1st instance in a putty and run below command to know host's IP
 ```
 hostname -i
 ```
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 32 19 AM" src="https://github.com/user-attachments/assets/be42728c-83fc-4f4a-baa6-05125fd3dd46" />
+
+Next open 2nd instance in a putty and run below command to know host's IP
+```
+hostname -i
+```
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 35 11 AM" src="https://github.com/user-attachments/assets/ce5cca1b-3c15-41ad-88c4-2510d5c9410d" />
+
+Now, Try to ping one instance to another instance in same subnet
+```
+ping (host IP)
+```
+As we can see in below screen ,we are not able to connect/ping to one instance to another.
+
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 44 12 AM" src="https://github.com/user-attachments/assets/5bcff12f-091b-41e7-98de-b068487975f1" />
+
+Go to console, click on burger menu and select VCN in Networking section
+
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 46 39 AM" src="https://github.com/user-attachments/assets/1087b8f6-4db4-44a2-9be8-f646e2eaeb29" />
+
+Scroll down and open the subnet (In which both instance are created)
+
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 48 36 AM" src="https://github.com/user-attachments/assets/5863345d-7c9d-42b9-9933-611795c6eef8" />
+
+Again scroll down and click on security list under Resources and open Default security list
+
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 52 33 AM" src="https://github.com/user-attachments/assets/9b5a2ca0-5ca3-4d0e-a4fe-e1775d6e6300" />
+
+Open your Public/private subnet and copy IPv4 CIDR
+
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 55 29 AM" src="https://github.com/user-attachments/assets/1fdf98cb-a873-40f6-a9ea-007822ee2afb" />
+
+
+Again open security list and click on add Ingress rule under Ingress rule
+
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 56 44 AM" src="https://github.com/user-attachments/assets/643dff09-4147-4587-8572-6bc15090f7a1" />
+
+New rule is created.as this rule allowed to connect 2 instance in the same subnet.
+
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 10 02 41 AM" src="https://github.com/user-attachments/assets/c50e86f7-2cec-4a94-b988-9cb44c75dccf" />
+
+As we can see here, we are now able to connect/ping between 2 instances in same subnet
+
+
+
+
+
