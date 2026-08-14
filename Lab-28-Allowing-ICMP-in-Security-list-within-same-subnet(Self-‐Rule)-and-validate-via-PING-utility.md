@@ -28,7 +28,7 @@ Scroll down and open the subnet (In which both instance are created)
 
 Again scroll down and click on security list under Resources and open Default security list
 
-<img width="1440" height="900" alt="Screenshot 2026-08-14 at 9 52 33 AM" src="https://github.com/user-attachments/assets/9b5a2ca0-5ca3-4d0e-a4fe-e1775d6e6300" />
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 10 49 43 PM" src="https://github.com/user-attachments/assets/7e9ac9d3-141b-45aa-bac9-d331cb577623" />
 
 Open your Public/private subnet and copy IPv4 CIDR
 
