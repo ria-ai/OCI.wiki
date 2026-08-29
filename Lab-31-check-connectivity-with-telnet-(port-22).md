@@ -17,8 +17,6 @@ In this example, we verify connectivity from an OCI Bastion Server to a private 
 
 * SSH service running on the private instance
 
-* Network Security List/NSG allowing TCP port 22
-
 * Access to the Bastion Server
 
 * Telnet installed on the Bastion Server
