@@ -61,7 +61,7 @@ telnet: command not found
 ```
 install Telnet:
 ```
-sudo dnf install -y telnet
+sudo dnf install telnet -y
 ```
 <img width="1440" height="900" alt="Screenshot 2026-08-29 at 10 22 35 AM" src="https://github.com/user-attachments/assets/d34abd2e-c3ea-4e7f-84c9-06b601329b48" />
 
