@@ -63,7 +63,7 @@ install Telnet:
 ```
 sudo dnf install telnet -y
 ```
-<img width="1440" height="900" alt="Screenshot 2026-08-29 at 10 22 35 AM" src="https://github.com/user-attachments/assets/d34abd2e-c3ea-4e7f-84c9-06b601329b48" />
+<img width="1440" height="900" alt="Screenshot 2026-08-29 at 2 42 35 PM" src="https://github.com/user-attachments/assets/2856417e-8a18-4434-8a34-ea28bac1a947" />
 
 # Step 4: Test TCP Port 22
 
