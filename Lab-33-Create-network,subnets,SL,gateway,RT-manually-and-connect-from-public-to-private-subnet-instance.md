@@ -287,6 +287,85 @@ ping <Application_Instance_Private_IP>
 ping 172.16.1.167
 ```
 
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 7 08 19 PM" src="https://github.com/user-attachments/assets/3256d0a2-20b5-4bbf-9861-778604750978" />
+
+
+our ping is successful, verify SSH port reachability using telnet:
+```
+telnet <Application_Instance_Private_IP> 22
+```
+```
+telnet 172.16.1.167 22
+```
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 7 19 19 PM" src="https://github.com/user-attachments/assets/6c8a1f86-0b01-43b0-b6d1-f614549fe85e" />
+
+Successful responses confirm that network communication and SSH port access between the Jump Server and the Application Instance are working correctly.
+
+# Step 5: Create a Directory and Store the SSH Private Key
+
+Create a directory on the Jump Server to store the SSH private key securely.
+```
+mkdir keys
+```
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 7 30 02 PM" src="https://github.com/user-attachments/assets/047d15f0-30dc-44e1-8d1f-e98b29fb2b39" />
+
+Navigate to the directory and create a file with the .pem extension. Paste the private key content into the file and save it.
+```
+cd keys
+```
+```
+vi privatekey.pem
+```
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 7 48 35 PM" src="https://github.com/user-attachments/assets/f39904ac-f980-4d75-8d45-dd4755f5ff95" />
+
+Assign the appropriate permissions to the private key file to ensure secure SSH authentication.
+```
+chmod 600 <path of file>
+```
+```
+chmod 600 ~/keys/privatekey.pem
+```
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 7 55 46 PM" src="https://github.com/user-attachments/assets/af8ada95-759b-4992-86d8-b889399f8a1a" />
+
+# Step 6: Log in to the Application Instance from the Jump Server
+
+Use the SSH private key stored on the Jump Server to establish an SSH connection to the Application Instance using its private IP address.
+```
+ssh -i <path of ssh key file> opc@<Application_Instance_Private_IP>
+```
+```
+ssh -i ~/keys/privatekey.pem opc@172.16.1.167
+```
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 8 01 04 PM" src="https://github.com/user-attachments/assets/6e9a728e-3100-4ebf-8d8d-a881a6c727cc" />
+
+Our connection is successful; we are successfully login in to the Application Instance.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
