@@ -101,7 +101,7 @@ Assign the appropriate permissions to the private key file to ensure secure SSH 
 chmod 600 <path of file>
 ```
 ```
-chmod 600 chmod 600 ~/keys/privatekey.pem
+ chmod 600 ~/keys/privatekey.pem
 ```
 <img width="1440" height="900" alt="Screenshot 2026-08-28 at 8 27 50 PM" src="https://github.com/user-attachments/assets/fc7b3c4a-783f-4aac-b347-89c4554ffc6a" />
 
