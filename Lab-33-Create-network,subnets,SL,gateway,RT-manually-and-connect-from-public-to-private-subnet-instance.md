@@ -133,6 +133,180 @@ An Internet Gateway allows resources in a Public Subnet to communicate with the 
 
 <img width="1440" height="900" alt="Screenshot 2026-09-03 at 12 38 27 PM" src="https://github.com/user-attachments/assets/78e77ccc-32dc-4dbb-be36-2c4b548ee3a0" />
 
+# 6. Create a Route Table for the Public Subnet
+
+A Route Table determines where network traffic should go.
+
+ **Create Route Table**
+
+1.Open the VCN.
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 2 18 25 PM" src="https://github.com/user-attachments/assets/f7f82e8e-ea80-43fa-9d16-0d43b5209c16" />
+
+2.Select Route Tables.
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 2 19 54 PM" src="https://github.com/user-attachments/assets/fb854c00-cb57-4b9b-8f24-b37c4c8b552e" />
+
+3.Click Create Route Table.
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 2 25 56 PM" src="https://github.com/user-attachments/assets/19e31206-8ea3-444b-995f-21e568ec75b9" />
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 2 27 08 PM" src="https://github.com/user-attachments/assets/32dcdf10-c81d-426d-9880-b60736185682" />
+
+# 7. Associate the Route Table with the Public Subnet
+
+Go to:
+
+VCN → Subnets → Public-Subnet
+
+Edit the subnet.
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 2 31 46 PM" src="https://github.com/user-attachments/assets/194e6bad-4e68-486f-883e-7779ae68d7f5" />
+
+Click on Save the changes.
+
+# 8. Create Security Lists
+
+A Security List acts as a virtual firewall for the subnet.
+
+Security Lists contain:
+
+* Ingress Rules
+* Egress Rules
+
+Ingress
+
+Ingress traffic is incoming traffic.
+
+Example:
+
+Internet → Instance
+
+Egress
+
+Egress traffic is outgoing traffic.
+
+Example:
+
+Instance → Internet
+
+# 9. Configure Security List for the Public Subnet
+
+The Public Instance needs to accept SSH connections.
+
+**Add SSH Ingress Rule**
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 02 02 PM" src="https://github.com/user-attachments/assets/9ae09582-b3b4-403a-bb9d-9991d6937604" />
+
+**ICMP**
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 04 08 PM" src="https://github.com/user-attachments/assets/0c2e56c2-974a-4e66-ac36-2591453b2def" />
+
+
+**Add Egress Rule**
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 08 32 PM" src="https://github.com/user-attachments/assets/93b531f5-2833-4491-838f-89924a613164" />
+
+# 10. Configure Security List for the Private Subnet
+
+The Private Instance should accept SSH connections only from the Public Subnet.
+
+**Add SSH Ingress Rule**
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 20 36 PM" src="https://github.com/user-attachments/assets/60e0a447-7d44-4549-bea7-420320f841f1" />
+
+This means:
+
+Only instances from the Public Subnet can connect to the Private Instance using SSH.
+
+**Allow ICMP**
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 25 17 PM" src="https://github.com/user-attachments/assets/3fdecfca-18b7-4483-aa15-06024f998bd3" />
+
+This allows ping requests from the Public Instance.
+
+**Add Egress Rule**
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 30 21 PM" src="https://github.com/user-attachments/assets/cc2b2e2b-db9b-4d3c-a9be-06675dd99e4e" />
+
+# 11. Create the Public Compute Instance
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 51 54 PM" src="https://github.com/user-attachments/assets/29a2a549-3fef-48e0-ae16-a25a3224f5d9" />
+
+This instance will act as a:
+
+Bastion Host / Jump Server.
+
+# 12. Create the Private Compute Instance
+
+Create another Compute Instance.
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 58 09 PM" src="https://github.com/user-attachments/assets/06a33d18-1f80-4900-98a1-57ebd24e9e3c" />
+
+The Private Instance does not have a Public IP address.
+
+Therefore, you cannot SSH directly from the Internet.
+
+# 13.connect private instance in private subnet from jump server(public_instance)
+
+# Steps
+
+# Step 1:Log in to the Jump Server
+
+
+Connect to the Jump Server (public_instance) using its Public IP address and SSH key.
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 4 14 46 PM" src="https://github.com/user-attachments/assets/c9bf7dcc-ec1f-47b2-9222-a66c2a68ea0c" />
+
+# Step 2: Configure Ingress Rules on the Private Subnet
+
+To allow communication from the Jump Server to the Application Instance, add the following Ingress Rules in the Security List associated with the Private Subnet:
+
+• Allow ICMP traffic from the Public Subnet CIDR for Ping validation.
+
+• Allow TCP Port 22 (SSH) from the Public Subnet CIDR for SSH connectivity.
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 4 27 10 PM" src="https://github.com/user-attachments/assets/85b3e280-cb5c-4ccc-a37b-78906bc7e2e2" />
+
+# Step 3: Configure Egress Rules on the Public Subnet
+
+To allow outbound communication from the Jump Server to the Application Instance, add the following Egress Rule in the Security List associated with the Public Subnet:
+
+• Allow ICMP traffic to the Private Subnet CIDR for Ping connectivity
+
+• Allow TCP Port 22 (SSH) to the Private Subnet CIDR for SSH connectivity.
+
+<img width="1440" height="900" alt="Screenshot 2026-09-03 at 4 34 59 PM" src="https://github.com/user-attachments/assets/4c5737d4-c846-4cd4-b402-6529aba50952" />
+
+# Step 4: Verify Network Connectivity
+
+From the Jump Server, verify connectivity to the Application Instance using the ping command:
+```
+ping <Application_Instance_Private_IP>
+```
+```
+ping 172.16.1.167
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
