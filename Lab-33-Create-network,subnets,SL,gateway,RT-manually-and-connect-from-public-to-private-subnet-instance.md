@@ -204,7 +204,7 @@ The Public Instance needs to accept SSH connections.
 
 **Add Egress Rule**
 
-<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 08 32 PM" src="https://github.com/user-attachments/assets/93b531f5-2833-4491-838f-89924a613164" />
+<img width="1440" height="900" alt="Screenshot 2026-09-10 at 9 41 16 AM" src="https://github.com/user-attachments/assets/04e18cb9-4a6a-4165-8e33-9f9225f6b855" />
 
 # 10. Configure Security List for the Private Subnet
 
@@ -212,7 +212,7 @@ The Private Instance should accept SSH connections only from the Public Subnet.
 
 **Add SSH Ingress Rule**
 
-<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 20 36 PM" src="https://github.com/user-attachments/assets/60e0a447-7d44-4549-bea7-420320f841f1" />
+<img width="1440" height="900" alt="Screenshot 2026-09-10 at 9 56 20 AM" src="https://github.com/user-attachments/assets/49d41050-8e92-4492-a5d1-46a9022e2230" />
 
 This means:
 
@@ -220,13 +220,13 @@ Only instances from the Public Subnet can connect to the Private Instance using 
 
 **Allow ICMP**
 
-<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 25 17 PM" src="https://github.com/user-attachments/assets/3fdecfca-18b7-4483-aa15-06024f998bd3" />
+<img width="1440" height="900" alt="Screenshot 2026-09-10 at 9 56 38 AM" src="https://github.com/user-attachments/assets/c8315969-106b-46de-9196-33a847f0bada" />
 
 This allows ping requests from the Public Instance.
 
 **Add Egress Rule**
 
-<img width="1440" height="900" alt="Screenshot 2026-09-03 at 3 30 21 PM" src="https://github.com/user-attachments/assets/cc2b2e2b-db9b-4d3c-a9be-06675dd99e4e" />
+<img width="1440" height="900" alt="Screenshot 2026-09-10 at 9 41 16 AM" src="https://github.com/user-attachments/assets/4c2a93f5-85f1-4c95-a57e-651e93060301" />
 
 # 11. Create the Public Compute Instance
 
