@@ -134,7 +134,7 @@ Open:
 Hub-DRG
    ↓
  Attachments
-
+```
 You should see something similar to:
 
 <img width="1440" height="900" alt="Screenshot 2026-09-10 at 4 03 37 PM" src="https://github.com/user-attachments/assets/e982bce0-72a2-4d0d-a01f-6ffb72d77866" />
@@ -151,6 +151,7 @@ The architecture is now:
            | DRG |
            +-----+
 ```
+
 # 8. Attach DRG to Spoke VCN
 
 Now create another DRG attachment.
@@ -195,7 +196,7 @@ You should now have two attachments.
                     |   SPOKE VCN    |
                     |198.168.0.0/16                |
                     +----------------+
-
+```
 
 
 
