@@ -10,7 +10,6 @@ In Oracle Cloud Infrastructure (OCI):
 * Spoke VCNs contain application workloads.
 * The Dynamic Routing Gateway (DRG) provides connectivity between the Hub and Spoke VCNs.
 * Route Tables determine where network traffic is sent.
-* Security Lists or Network Security Groups (NSGs) control allowed traffic.
 
 # 2. What is a Hub-and-Spoke Model?
 
