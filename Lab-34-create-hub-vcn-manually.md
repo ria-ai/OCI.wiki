@@ -186,5 +186,6 @@ The DRG is now attached to the Hub VCN.
 
 <img width="1440" height="900" alt="Screenshot 2026-09-10 at 2 54 14 PM" src="https://github.com/user-attachments/assets/86b9cb7d-f7d1-4f92-b8df-ca8fbcaebe82" />
 
+<img width="1440" height="900" alt="Screenshot 2026-09-10 at 2 57 44 PM" src="https://github.com/user-attachments/assets/b242cac8-3ceb-46f9-b3a3-cef54baae698" />
 
 
