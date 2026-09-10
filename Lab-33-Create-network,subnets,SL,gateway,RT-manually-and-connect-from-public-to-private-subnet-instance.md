@@ -271,11 +271,9 @@ To allow communication from the Jump Server to the Application Instance, add the
 
 To allow outbound communication from the Jump Server to the Application Instance, add the following Egress Rule in the Security List associated with the Public Subnet:
 
-• Allow ICMP traffic to the Private Subnet CIDR for Ping connectivity
+• Allow all protocols
 
-• Allow TCP Port 22 (SSH) to the Private Subnet CIDR for SSH connectivity.
-
-<img width="1440" height="900" alt="Screenshot 2026-09-03 at 4 34 59 PM" src="https://github.com/user-attachments/assets/4c5737d4-c846-4cd4-b402-6529aba50952" />
+<img width="1440" height="900" alt="Screenshot 2026-09-10 at 11 41 28 AM" src="https://github.com/user-attachments/assets/dbec6d27-4014-4c9c-9ba0-1a4a2db3c296" />
 
 # Step 4: Verify Network Connectivity
 
