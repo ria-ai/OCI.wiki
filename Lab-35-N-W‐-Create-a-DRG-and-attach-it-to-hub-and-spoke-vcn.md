@@ -175,6 +175,7 @@ You should now have two attachments.
 
 <img width="1440" height="900" alt="Screenshot 2026-09-10 at 4 18 29 PM" src="https://github.com/user-attachments/assets/d42e0cf2-d93e-484e-8ae9-08ff074105c6" />
 
+
 # 10. Final Architecture
 ```
                     +----------------+
