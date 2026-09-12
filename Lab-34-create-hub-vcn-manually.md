@@ -119,7 +119,7 @@ Hub VCN
    → Route Tables
    → Create Route Table
 
-<img width="1440" height="900" alt="Screenshot 2026-09-10 at 2 22 37 PM" src="https://github.com/user-attachments/assets/9cd815b0-4838-4884-b8a3-48e2b8f95a25" />
+<img width="1440" height="900" alt="Screenshot 2026-09-12 at 2 23 37 PM" src="https://github.com/user-attachments/assets/1750b7a2-2d89-4f8d-8ecd-60d9a606fa57" />
 
 Add a route rule:
 
