@@ -60,7 +60,7 @@ Create VCN
 
 Enter the following details.
 
-<img width="1440" height="900" alt="Screenshot 2026-09-10 at 1 15 58 PM" src="https://github.com/user-attachments/assets/f6674fff-bf10-4963-8de2-9f81c05a12d5" />
+<img width="1440" height="900" alt="Screenshot 2026-09-12 at 2 12 34 PM" src="https://github.com/user-attachments/assets/ab07895e-ea8d-45d4-9b0f-fd0b684f4820" />
 
 Click:
 
@@ -90,7 +90,7 @@ Hub-VCN
 
 For example, create a public subnet.
 
-<img width="1440" height="900" alt="Screenshot 2026-09-10 at 1 24 24 PM" src="https://github.com/user-attachments/assets/8d2932cb-82e4-4907-8859-a98f302f6f20" />
+<img width="1440" height="900" alt="Screenshot 2026-09-12 at 2 16 21 PM" src="https://github.com/user-attachments/assets/05ebef04-b4b9-407c-958e-cc494e88f2c1" />
 
 Click:
 
@@ -106,7 +106,7 @@ Hub VCN
    → Internet Gateways
    → Create Internet Gateway
 
-<img width="1440" height="900" alt="Screenshot 2026-09-10 at 2 16 29 PM" src="https://github.com/user-attachments/assets/e3c1fc8f-7bcd-48bb-8556-caddeef26c72" />
+<img width="1440" height="900" alt="Screenshot 2026-09-12 at 2 18 57 PM" src="https://github.com/user-attachments/assets/dbb698f9-1cb9-45b6-b26c-c836f43cf4b9" />
 
 Click:
 
