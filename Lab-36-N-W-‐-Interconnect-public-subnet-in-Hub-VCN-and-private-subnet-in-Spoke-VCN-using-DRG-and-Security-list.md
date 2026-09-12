@@ -139,7 +139,7 @@ Spoke VCN → Security Lists
 
 <img width="1440" height="900" alt="Screenshot 2026-09-12 at 10 31 35 AM" src="https://github.com/user-attachments/assets/2b38ffd2-1570-4143-ba80-d32b78fb361c" />
 
-11. Verify the Spoke Private Instance
+# 11. Verify the Spoke Private Instance
 
 Connect to the Hub public instance.
 
