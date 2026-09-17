@@ -22,6 +22,13 @@ When reviewing the Route tables, it is observed that they encompass all the subn
 
 Adding a new subnet to the Spoke VCN will automatically update the Route tables. To confirm this, a Private Subnet is being created within the Spoke VCN for validation purposes.
 
+<img width="1440" height="900" alt="Screenshot 2026-09-17 at 10 11 47 AM" src="https://github.com/user-attachments/assets/8f8cb3ac-eb8e-46c9-8039-c54f561e9c97" />
+
+<img width="1440" height="900" alt="Screenshot 2026-09-17 at 10 13 25 AM" src="https://github.com/user-attachments/assets/3eb36688-cd30-47de-a15c-496b68d5fc0c" />
+
+<img width="1440" height="900" alt="Screenshot 2026-09-17 at 10 15 05 AM" src="https://github.com/user-attachments/assets/21a6a4c0-696a-41cd-b25d-bfe72f15ea3e" />
+
+
 
 
 
