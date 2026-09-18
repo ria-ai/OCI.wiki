@@ -29,9 +29,9 @@ If ping works, network connectivity is fine. Our ping works fine.
 <img width="1440" height="900" alt="Screenshot 2026-09-17 at 11 09 06 AM" src="https://github.com/user-attachments/assets/00685731-d4f0-40fa-9608-d87bd20dfaed" />
 
 # 2. Check Port Connectivity
-```
+
 **From Source Server:**
-```
+
 ```
 telnet <target_server_ip> <Port_Number>
 ```
