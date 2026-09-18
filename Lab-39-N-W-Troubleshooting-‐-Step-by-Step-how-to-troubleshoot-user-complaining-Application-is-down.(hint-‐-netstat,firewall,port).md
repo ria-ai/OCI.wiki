@@ -52,7 +52,6 @@ Our connection fails, so we have to continue troubleshooting.
 # 4. Check firewalld Status
 
 **On Target Server:**
-
 ```
 systemctl status firewalld
 ```
