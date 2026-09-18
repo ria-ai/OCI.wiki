@@ -37,6 +37,7 @@ telnet <target_server_ip> <Port_Number>
 ```
 telnet 192.168.0.142 80
 ```  
+
 <img width="1440" height="900" alt="Screenshot 2026-09-17 at 11 15 06 AM" src="https://github.com/user-attachments/assets/479eaf14-66cf-48ca-9fc8-209439a7e0e0" />
 
 Our connection fails, so we have to continue troubleshooting.
