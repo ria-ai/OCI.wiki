@@ -28,6 +28,12 @@ Adding a new subnet to the Spoke VCN will automatically update the Route tables.
 
 <img width="1440" height="900" alt="Screenshot 2026-09-17 at 10 15 05 AM" src="https://github.com/user-attachments/assets/21a6a4c0-696a-41cd-b25d-bfe72f15ea3e" />
 
+When I created private subnet inside spoke vcn and click Refresh Table in DRG auto-generated route table it didn't update rules for new subnet because it already have route rules for vcn which we can see that cidr is /16 no /24 due to which OCI don't prefer to add route rules for specific subnets.
+
+<img width="1440" height="900" alt="Screenshot 2026-09-18 at 10 24 09 AM" src="https://github.com/user-attachments/assets/a14bba81-3247-4613-a800-2f9dadaff3ce" />
+
+
+
 
 
 
