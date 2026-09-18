@@ -31,7 +31,6 @@ If ping works, network connectivity is fine. Our ping works fine.
 # 2. Check Port Connectivity
 
 **From Source Server:**
-
 ```
 telnet <target_server_ip> <Port_Number>
 ```
