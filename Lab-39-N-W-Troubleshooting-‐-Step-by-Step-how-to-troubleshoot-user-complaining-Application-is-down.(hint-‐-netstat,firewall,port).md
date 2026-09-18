@@ -23,6 +23,7 @@ ping <target_server_ip>
 ```
 ping 192.168.0.142
 ```
+
 If ping works, network connectivity is fine. Our ping works fine.
 
 <img width="1440" height="900" alt="Screenshot 2026-09-17 at 11 09 06 AM" src="https://github.com/user-attachments/assets/00685731-d4f0-40fa-9608-d87bd20dfaed" />
@@ -36,6 +37,7 @@ telnet <target_server_ip> <Port_Number>
 ```
 telnet 192.168.0.142 80
 ```  
+
 <img width="1440" height="900" alt="Screenshot 2026-09-17 at 11 15 06 AM" src="https://github.com/user-attachments/assets/479eaf14-66cf-48ca-9fc8-209439a7e0e0" />
 
 Our connection fails, so we have to continue troubleshooting.
@@ -82,6 +84,7 @@ If our port is not listed, firewall is blocking it or port is not added in firew
 ```
 sudo firewall-cmd --permanent --zone=public --add-port=80/tcp
 ```
+
 <img width="1440" height="900" alt="Screenshot 2026-09-17 at 11 38 37 AM" src="https://github.com/user-attachments/assets/512683a8-9f8b-4244-af71-1f64b7f788f2" />
 
 **Reload firewall:**
@@ -192,43 +195,7 @@ The server is now listening on Port 80.
 telnet 192.168.0.142 80
 ```
 
-192.168.0.142 |  
--- | --
-
-
-<br class="Apple-interchange-newline">
-192.168.0.142 |  
--- | --
-
-
-<br class="Apple-interchange-newline">
-192.168.0.142 |  
--- | --
-
-
-<br class="Apple-interchange-newline">
-192.168.0.142 |  
--- | --
-
-
-<br class="Apple-interchange-newline">
-192.168.0.142 |  
--- | --
-
-
-<br class="Apple-interchange-newline">
-
-
-
-
-
-
-
-
-
-
-
-
+192.168.0.142  
 
 
 
