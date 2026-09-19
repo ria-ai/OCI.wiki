@@ -194,7 +194,31 @@ The server is now listening on Port 80.
 telnet 192.168.0.142 80
 ```
 
-192.168.0.142  
+<img width="1440" height="900" alt="Screenshot 2026-09-19 at 9 20 59 PM" src="https://github.com/user-attachments/assets/de6bd410-203b-4c95-866b-4dc05728d12f" />
+
+The web service is responding successfully on Port 80.
+
+
+# Troubleshooting Summary
+
+The issue was related to port 80 connectivity between two servers in the same subnet. Initial troubleshooting confirmed that basic network connectivity was working successfully, as the target server responded to ping requests. Port connectivity testing using telnet failed, indicating that further investigation was required.
+
+OCI Security List configuration was verified, and the required ingress rule for TCP port 80 was already present. The Linux firewall (firewalld) was checked and found to be active. Port 80 was verified in the firewall configuration and was successfully allowed.
+
+Despite the firewall configuration being correct, telnet continued to return a "Connection Refused" error. This indicated that the target server was reachable, but no service was listening on port 80. Verification using netstat confirmed that no process was listening on the required port.
+
+Further investigation revealed that the Apache HTTP Server (httpd) package was not installed on the target server. The Apache HTTP Server was installed, started, and enabled. After installation, port 80 was verified to be in a listening state. A final telnet test from the source server confirmed successful connectivity to port 80.
+
+**Root Cause**
+
+No application/service was listening on port 80 because the Apache HTTP Server (httpd) was not installed on the target server.
+
+**Resolution**
+
+Installed and started the Apache HTTP Server (httpd), verified port 80 was listening, and successfully restored connectivity between the servers.
+
+
+ 
 
 
 
