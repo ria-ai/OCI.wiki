@@ -15,7 +15,7 @@ Connect to the Application server via the Bastion Server.
 ssh -i /home/opc/keys/privkey.pem opc@192.168.0.142
 ```
 
-<img width="1440" height="900" alt="Screenshot 2026-09-24 at 11 32 36 AM" src="https://github.com/user-attachments/assets/10db5d3b-023a-4310-975f-6c3dbf6533c2" />
+<img width="1440" height="900" alt="Screenshot 2026-09-24 at 12 23 25 PM" src="https://github.com/user-attachments/assets/6555f67e-60c9-440a-b205-8a9ab2bd8040" />
 
 # 2. Ping google.com
 
