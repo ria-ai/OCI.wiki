@@ -2,8 +2,6 @@
 
 # Scenario
 
-• Server A and Server B are in the same subnet.
-
 • Ping is working between servers.
 
 • OCI Security List / NSG rules are already configured correctly.
@@ -48,7 +46,7 @@ Our connection fails, so we have to continue troubleshooting.
 
 **Here we have the ingress rule**
 
-<img width="1440" height="900" alt="Screenshot 2026-09-17 at 11 20 54 AM" src="https://github.com/user-attachments/assets/27c3bd3b-c344-4552-b35f-9f606a5b4876" />
+<img width="1440" height="900" alt="Screenshot 2026-09-24 at 10 24 06 AM" src="https://github.com/user-attachments/assets/91f55410-6dd5-45d9-b88a-86232dd566e0" />
 
 # 4. Check firewalld Status
 
