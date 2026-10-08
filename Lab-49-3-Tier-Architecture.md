@@ -64,8 +64,7 @@ Examples: Databases, data storage systems (e.g., MySQL, PostgreSQL, Oracle).
 |  Server     |
 |  (Private)  |
 +-------------+
-
-
+        
 
 # Steps to Implement the 3-Tier Architecture in OCI
 
