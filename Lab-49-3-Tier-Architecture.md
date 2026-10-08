@@ -65,6 +65,8 @@ Examples: Databases, data storage systems (e.g., MySQL, PostgreSQL, Oracle).
 |  (Private)  |
 +-------------+
 
+
+
 # Steps to Implement the 3-Tier Architecture in OCI
 
 **1.Create a Virtual Cloud Network (VCN)**
