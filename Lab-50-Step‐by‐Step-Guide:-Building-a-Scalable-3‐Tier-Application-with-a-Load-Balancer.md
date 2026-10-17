@@ -385,6 +385,55 @@ After the Load Balancer is created:
 
 <img width="1440" height="900" alt="Screenshot 2026-10-16 at 2 01 35 AM" src="https://github.com/user-attachments/assets/a7721d1e-f179-42d2-abf7-9b3b15684edd" />
 
+Note: The Load Balancer is currently showing a Critical backend health status. Therefore, the required network configuration, including Security Lists and Route Tables, must be completed to allow traffic between the Load Balancer and the backend servers.
+
+# OCI Network Configuration
+
+After creating the Load Balancer, configure the Security Lists and Route Tables associated with the Web, App, and DB subnets.
+
+# Step 1: Configure Web Subnet
+
+<img width="1440" height="900" alt="Screenshot 2026-10-17 at 12 25 14 PM" src="https://github.com/user-attachments/assets/44161e91-aeef-4609-95ea-57d5290b1200" />
+
+<img width="1440" height="900" alt="Screenshot 2026-10-17 at 12 30 11 PM" src="https://github.com/user-attachments/assets/e556432b-575f-4c00-89f1-2ea7a3e802d9" />
+
+# Step 2: Configure App Subnet
+
+<img width="1440" height="900" alt="Screenshot 2026-10-17 at 12 32 14 PM" src="https://github.com/user-attachments/assets/50719f1c-fab1-4529-9105-88ad39dfb819" />
+
+# Step 3: Configure DB Subnet
+
+<img width="1440" height="900" alt="Screenshot 2026-10-17 at 12 33 48 PM" src="https://github.com/user-attachments/assets/cb3351ab-423a-47d6-baa4-6c23a5f7ee0f" />
+
+# Verify Load Balancer Connectivity
+
+After completing the Load Balancer and network configuration, verify that the application is accessible through the Load Balancer.
+
+1.Open the Load Balancer in the OCI Console.
+
+2.Copy the Public IP Address assigned to the Load Balancer.
+
+3.Open a web browser and enter the Load Balancer Public IP using HTTP:
+```
+http://<Load-Balancer-Public-IP>
+```
+4.Verify that the application website is displayed successfully.
+
+5.Refresh the page multiple times to verify that traffic is being distributed across the configured backend servers.
+
+6.Confirm that the backend servers are showing Healthy status in the Load Balancer backend set.
+
+Expected Result:
+
+The application website should be accessible through the Load Balancer Public IP, confirming that the Load Balancer, networking, listener, and backend connectivity are working correctly.
+
+<img width="1440" height="900" alt="Screenshot 2026-10-17 at 12 36 39 PM" src="https://github.com/user-attachments/assets/c6efd0c8-b52e-4d8e-b1b9-d62d65008ae9" />
+
+<img width="1440" height="900" alt="Screenshot 2026-10-17 at 12 40 05 PM" src="https://github.com/user-attachments/assets/3c04094f-da09-4868-905e-64d8630c41e9" />
+
+
+
+
 
 
 
