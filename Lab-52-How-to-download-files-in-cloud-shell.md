@@ -10,4 +10,4 @@ To download the file we need to give path of the file. But we don’t need to gi
 
 <img width="1440" height="900" alt="Screenshot 2026-10-22 at 1 20 52 PM" src="https://github.com/user-attachments/assets/af28797c-e8fc-4ae9-b95f-a7b74756a8f4" />
 
-<img width="1440" height="900" alt="Screenshot 2026-10-22 at 1 20 52 PM" src="https://github.com/user-attachments/assets/5541ca03-a193-44d7-9cbb-91193ae2a3b4" />
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 1 26 04 PM" src="https://github.com/user-attachments/assets/202a4b3d-115e-4fd5-887d-7d2d96e928b8" />
