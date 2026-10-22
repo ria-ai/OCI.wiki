@@ -64,6 +64,21 @@ Notification Corrective/remediation action Automatic response User-confirmed res
 
 <img width="1440" height="900" alt="Screenshot 2026-10-22 at 5 53 48 PM" src="https://github.com/user-attachments/assets/c82b4df0-0f38-497c-bfdf-db6e1ebb248a" />
 
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 6 20 46 PM" src="https://github.com/user-attachments/assets/346f3fa8-afe8-4732-ad38-2faad13cbe8a" />
+
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 6 22 42 PM" src="https://github.com/user-attachments/assets/1ae5f71f-b77d-4955-b89f-92d9c98277c1" />
+
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 6 26 08 PM" src="https://github.com/user-attachments/assets/4050a560-418b-4059-b3cd-b1962cef1056" />
+
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 8 15 23 PM" src="https://github.com/user-attachments/assets/a98ead0d-2a82-4762-a368-2cc227ca197a" />
+
+
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 8 11 30 PM" src="https://github.com/user-attachments/assets/2a7302f5-735f-4da9-889b-22f2e0d7f24f" />
+
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 8 13 52 PM" src="https://github.com/user-attachments/assets/645d2cb6-0a26-4ac1-9fda-cee3046873b4" />
+
+
+
 
 
 
