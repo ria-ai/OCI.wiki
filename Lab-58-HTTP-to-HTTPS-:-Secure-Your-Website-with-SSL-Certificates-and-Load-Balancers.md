@@ -92,6 +92,44 @@ In the next step, domain verification is necessary. We will use the DNS method t
 
 Ensure that a domain account is configured and you have bought a domain.
 
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 4 36 22 PM" src="https://github.com/user-attachments/assets/f6a4e49a-9f27-4171-9772-906f5118fb31" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 4 38 15 PM" src="https://github.com/user-attachments/assets/44a16714-fef9-49b4-b6ea-1a6879b62ccb" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 5 03 08 PM" src="https://github.com/user-attachments/assets/0c928393-b345-4fb0-8ee7-efd0550c1bff" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 5 02 36 PM" src="https://github.com/user-attachments/assets/50d44cda-69ea-41d0-9f7c-ed3ca05a9439" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 5 06 17 PM" src="https://github.com/user-attachments/assets/76ceda37-320a-418e-a712-2226ad0d707e" />
+```
+keytool -importkeystore -srckeystore keystore.jks -destkeystore keystore.p12 -srcstoretype jks -deststoretype pkcs12
+```
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 11 59 PM" src="https://github.com/user-attachments/assets/37ce54a2-204e-4f1c-9ff6-6fc60a036935" />
+```
+openssl pkcs12 -nodes -in keystore.p12 -out keystore.pem
+```
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 15 22 PM" src="https://github.com/user-attachments/assets/8a58545d-c604-4d2f-b8bb-b3d4d80107a8" />
+```
+cat keystore.pem
+```
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 17 38 PM" src="https://github.com/user-attachments/assets/96799951-b0cd-4e8b-9962-1f67e2e29dff" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 20 56 PM" src="https://github.com/user-attachments/assets/2ac264a6-cb51-4699-a8fa-8e916e9af70a" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 27 23 PM" src="https://github.com/user-attachments/assets/53782464-49ae-437a-b6e5-cae7aafb50fb" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 27 29 PM" src="https://github.com/user-attachments/assets/8963ef33-d536-44d5-a24c-d8b13c69b4a1" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 8 56 59 PM" src="https://github.com/user-attachments/assets/9d419388-a233-4ef2-85ae-7704ba09d8ae" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 8 59 02 PM" src="https://github.com/user-attachments/assets/f49367bc-56a5-41aa-9668-1637fe1678e2" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 9 01 09 PM" src="https://github.com/user-attachments/assets/aa3b9875-fb08-4339-92f9-58a494b34b39" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-05 at 9 03 06 PM" src="https://github.com/user-attachments/assets/0a252a7c-6550-4d34-a1da-411dd71d95b5" />
+
+
+
 
 
 
