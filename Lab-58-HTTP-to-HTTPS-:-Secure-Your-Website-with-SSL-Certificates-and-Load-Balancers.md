@@ -115,7 +115,7 @@ openssl pkcs12 -nodes -in keystore.p12 -out keystore.pem
 ```
 cat keystore.pem
 ```
-<img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 17 38 PM" src="https://github.com/user-attachments/assets/96799951-b0cd-4e8b-9962-1f67e2e29dff" />
+<img width="1440" height="900" alt="Screenshot 2026-11-06 at 6 08 36 PM" src="https://github.com/user-attachments/assets/42b02d79-4626-4cba-964d-8bc0ac3bd6ee" />
 
 <img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 20 56 PM" src="https://github.com/user-attachments/assets/2ac264a6-cb51-4699-a8fa-8e916e9af70a" />
 
