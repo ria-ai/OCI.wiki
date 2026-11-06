@@ -101,14 +101,17 @@ Ensure that a domain account is configured and you have bought a domain.
 <img width="1440" height="900" alt="Screenshot 2026-11-05 at 5 02 36 PM" src="https://github.com/user-attachments/assets/50d44cda-69ea-41d0-9f7c-ed3ca05a9439" />
 
 <img width="1440" height="900" alt="Screenshot 2026-11-05 at 5 06 17 PM" src="https://github.com/user-attachments/assets/76ceda37-320a-418e-a712-2226ad0d707e" />
+
 ```
 keytool -importkeystore -srckeystore keystore.jks -destkeystore keystore.p12 -srcstoretype jks -deststoretype pkcs12
 ```
 <img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 11 59 PM" src="https://github.com/user-attachments/assets/37ce54a2-204e-4f1c-9ff6-6fc60a036935" />
+
 ```
 openssl pkcs12 -nodes -in keystore.p12 -out keystore.pem
 ```
 <img width="1440" height="900" alt="Screenshot 2026-11-05 at 6 15 22 PM" src="https://github.com/user-attachments/assets/8a58545d-c604-4d2f-b8bb-b3d4d80107a8" />
+
 ```
 cat keystore.pem
 ```
