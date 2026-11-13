@@ -14,6 +14,8 @@ Without Azure:
 *  Install an operating system.
 *  Configure storage.
 *  Maintain hardware and security.
+
+
 With Azure:
 *  Create a virtual machine.
 *  Configure networking.
