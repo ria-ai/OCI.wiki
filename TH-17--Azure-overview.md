@@ -9,17 +9,17 @@ Instead of purchasing and maintaining physical servers, companies can use Azure 
 For example, suppose a company wants to host a website.
 
 Without Azure:
-* - Purchase physical servers.
-* - Set up networking.
-* - Install an operating system.
-* - Configure storage.
-* - Maintain hardware and security.
+*  Purchase physical servers.
+*  Set up networking.
+*  Install an operating system.
+*  Configure storage.
+*  Maintain hardware and security.
 With Azure:
-* - Create a virtual machine.
-* - Configure networking.
-* - Install a web server.
-* - Host the website.
-* - Pay for the resources used.
+*  Create a virtual machine.
+*  Configure networking.
+*  Install a web server.
+*  Host the website.
+*  Pay for the resources used.
 
 # 2. Important Azure services
 
