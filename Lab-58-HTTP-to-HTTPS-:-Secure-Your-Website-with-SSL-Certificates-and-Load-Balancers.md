@@ -137,7 +137,7 @@ cat keystore.pem
 
 <img width="1440" height="900" alt="Screenshot 2026-11-05 at 11 00 10 PM" src="https://github.com/user-attachments/assets/02ba7bcf-382c-4e72-b295-8b8d87f7008d" />
 
-<img width="1440" height="900" alt="Screenshot 2026-11-17 at 1 18 03 PM" src="https://github.com/user-attachments/assets/05e43502-3ebe-4f83-88a0-ce528c98aeb6" />
+<img width="1440" height="900" alt="Screenshot 2026-11-17 at 1 20 21 PM" src="https://github.com/user-attachments/assets/421e131e-f035-4c86-a379-4336f1453d9a" />
 
 <img width="1440" height="900" alt="Screenshot 2026-11-17 at 1 18 03 PM" src="https://github.com/user-attachments/assets/b0c1da97-b803-4abb-b62d-f98e5972b9c8" />
 
