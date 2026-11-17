@@ -94,6 +94,8 @@ Ensure that a domain account is configured and you have bought a domain.
 
 <img width="1440" height="900" alt="Screenshot 2026-11-05 at 4 36 22 PM" src="https://github.com/user-attachments/assets/f6a4e49a-9f27-4171-9772-906f5118fb31" />
 
+<img width="1440" height="900" alt="Screenshot 2026-11-16 at 4 08 10 PM" src="https://github.com/user-attachments/assets/fde686e5-936e-42db-85cc-5b34257a3db7" />
+
 <img width="1440" height="900" alt="Screenshot 2026-11-05 at 4 38 15 PM" src="https://github.com/user-attachments/assets/44a16714-fef9-49b4-b6ea-1a6879b62ccb" />
 
 <img width="1440" height="900" alt="Screenshot 2026-11-05 at 5 03 08 PM" src="https://github.com/user-attachments/assets/0c928393-b345-4fb0-8ee7-efd0550c1bff" />
