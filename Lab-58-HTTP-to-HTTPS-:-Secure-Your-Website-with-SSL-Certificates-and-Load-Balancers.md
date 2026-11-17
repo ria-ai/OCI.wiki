@@ -28,7 +28,7 @@ Inside this keytool directory, we have to run this command
 ```
 keytool -genkey -alias test -keyalg RSA -keysize 2048 -keystore keystore.jks
 ```
-<img width="1440" height="900" alt="Screenshot 2026-11-05 at 1 55 57 PM" src="https://github.com/user-attachments/assets/e5ac9f28-5bac-4619-bd1a-a945505597d3" />
+<img width="1440" height="900" alt="Screenshot 2026-11-16 at 3 55 29 PM" src="https://github.com/user-attachments/assets/e8462f79-51ac-4f1a-bc28-f93f1a7293e9" />
 
 We need to provide the following details, ensuring that the alias is unique for each URL.
 
