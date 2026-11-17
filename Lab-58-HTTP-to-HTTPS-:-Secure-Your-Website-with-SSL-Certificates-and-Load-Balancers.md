@@ -34,7 +34,7 @@ We need to provide the following details, ensuring that the alias is unique for 
 
 we can see one file is created named keystore.jks
 
-<img width="1440" height="900" alt="Screenshot 2026-11-05 at 2 10 42 PM" src="https://github.com/user-attachments/assets/f1f3f815-b2a0-49ae-a830-8e170f6f474e" />
+<img width="1440" height="900" alt="Screenshot 2026-11-16 at 3 55 29 PM" src="https://github.com/user-attachments/assets/91e4057a-d1a6-4e17-b363-ede72a415d1a" />
 
 Now we have to check the generated key so we have to run this command,
 ```
