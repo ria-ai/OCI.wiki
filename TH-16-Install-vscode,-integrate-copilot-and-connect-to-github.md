@@ -26,7 +26,10 @@
 
 <img width="1440" height="900" alt="Screenshot 2026-10-28 at 1 49 46 PM" src="https://github.com/user-attachments/assets/44f9f768-aae6-41ae-a0c1-200bdbb63749" />
 
-<img width="1440" height="900" alt="Screenshot 2026-10-28 at 2 00 34 PM" src="https://github.com/user-attachments/assets/5247b7fe-a46c-4a13-a48f-12d50a2dd45e" />
+<img width="1440" height="900" alt="Screenshot 2026-11-19 at 4 48 08 PM" src="https://github.com/user-attachments/assets/59f1c4ce-6519-47d7-9ccd-b8ff22c90d32" />
+
+<img width="1440" height="900" alt="Screenshot 2026-11-19 at 4 48 23 PM" src="https://github.com/user-attachments/assets/531808df-d767-4bba-a089-e0774ce77683" />
+
 
 
 
